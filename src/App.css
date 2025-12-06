@@ -1,0 +1,15 @@
+.container {
+  text-align: center;
+  margin-top: 200px;
+}
+
+.btn{
+  padding: 10px 20px;
+  background-color: rgb(224, 191, 129);
+  color: #000000;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: poiter;
+
+}
